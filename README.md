@@ -11,7 +11,7 @@ This is a minimal ESP-IDF example project that blinks an LED on GPIO2.
 ### 1. Install ESP-IDF
 
 Use the official installer for your OS:
-- **Windows**: https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32/get-started/windows-setup.html
+- **Docs**: https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32/get-started/
   
 ### 2. Set IDF_PATH environment variable
 
