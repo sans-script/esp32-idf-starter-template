@@ -1,0 +1,34 @@
+# Build directories
+build/
+sdkconfig.old
+sdkconfig
+
+# IDE
+.vscode/*
+!.vscode/*.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+*.exe
+
+# Project specific
+.DS_Store
+.project
+.pydevproject

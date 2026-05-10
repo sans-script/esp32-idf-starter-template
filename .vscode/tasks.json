@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ESP-IDF: set-target",
+      "type": "shell",
+      "command": "idf.py set-target esp32",
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      }
+    },
+    {
+      "label": "ESP-IDF: build",
+      "type": "shell",
+      "command": "idf.py build",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: flash",
+      "type": "shell",
+      "command": "idf.py -p COM3 flash",
+      "group": "none",
+      "problemMatcher": []
+    }
+  ]
+}
